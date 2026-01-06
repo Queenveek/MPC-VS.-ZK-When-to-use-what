@@ -1,1 +1,1 @@
-# MPC-VS.-ZK-When-to-use-what
+# MPC VS ZK: When to use what
